@@ -53,6 +53,8 @@ goto fail
 
 :findJavaFromJavaHome
 set JAVA_HOME=%JAVA_HOME:"=%
+rem Trim leading and trailing spaces from JAVA_HOME
+for /f "tokens=* delims= " %%a in ("%JAVA_HOME%") do set JAVA_HOME=%%a
 set JAVA_EXE=%JAVA_HOME%/bin/java.exe
 
 if exist "%JAVA_EXE%" goto execute

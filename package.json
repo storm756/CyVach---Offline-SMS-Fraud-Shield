@@ -10,8 +10,16 @@
     "test": "jest"
   },
   "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-native-ml-kit/identify-languages": "^2.0.0",
+    "@react-native-ml-kit/translate-text": "^0.5.0",
+    "@react-native-voice/voice": "^3.2.4",
+    "onnxruntime-react-native": "^1.23.0",
     "react": "18.2.0",
-    "react-native": "0.74.3"
+    "react-native": "0.74.3",
+    "react-native-android-sms-listener": "^0.8.0",
+    "react-native-fs": "^2.20.0",
+    "react-native-get-sms-android": "^2.1.0"
   },
   "devDependencies": {
     "@babel/core": "^7.20.0",

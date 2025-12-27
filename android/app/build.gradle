@@ -81,6 +81,8 @@ android {
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
         versionName "1.0"
+        // Increase memory for large model files
+        multiDexEnabled true
     }
     signingConfigs {
         debug {
