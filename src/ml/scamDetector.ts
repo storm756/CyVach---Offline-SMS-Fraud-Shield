@@ -332,10 +332,6 @@ export async function classifyText(text: string): Promise<ClassificationResult> 
     const label = LABEL_MAP[maxIdx] || 'ham';
     const confidence = maxProb;
 
-    // Log all probabilities for debugging
-    const probs = probabilities.map((p, i) => `${LABEL_MAP[i]}:${(p * 100).toFixed(1)}%`).join(', ');
-    console.log(`"${textToClassify.substring(0, 50)}..." → ${label} (${(confidence * 100).toFixed(1)}%) [${probs}]`);
-
     return { label, confidence };
   } catch (e) {
     console.error('ONNX inference error:', e);
