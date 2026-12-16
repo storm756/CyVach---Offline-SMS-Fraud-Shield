@@ -15,7 +15,6 @@ This is a student and faculty project maintained on a best-effort basis. There i
 - The SMS broadcast receiver is exported without requiring `android.permission.BROADCAST_SMS`, so another app on the phone may be able to inject fake "incoming" messages into the CyVach list.
 - Sender rules trust the header: any sender ID ending in `-G` is labelled safe and `-P` is labelled promotional, whatever the message says.
 - If inference fails, the message is labelled `HAM` (safe) at 50% instead of "unknown".
-- The first 50 characters of classified messages are written to the Android system log.
 - CSV export redaction is pattern-based and incomplete, and the file is written to the public Downloads folder.
 - Release APKs built from this repository are signed with the public React Native debug key. A matching signature proves nothing about who built an APK; only install builds from a source you trust.
 - `npm audit` reports vulnerabilities in the React Native 0.74 toolchain dependencies; they have not been upgraded.

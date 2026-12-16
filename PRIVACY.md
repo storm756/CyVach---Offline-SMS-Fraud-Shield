@@ -32,7 +32,6 @@ The manifest also declares `RECEIVE_MMS` and `READ_PHONE_STATE`. No feature in t
 - A label and confidence score per message ID, in the app's private storage (AsyncStorage). Message text is not stored there. Entries expire after 14 days, checked when they are next read.
 - A copy of the model and vocabulary in the app's cache.
 - **CSV exports**, only if you choose Export. They are written to the public Downloads folder, where other apps with storage access may read them. Redaction of numbers, names and amounts is pattern-based and **will miss things**. Treat an export as containing your messages.
-- **Device log.** The classifier currently writes the first 50 characters of each classified message (after any translation) to Android's system log. Ordinary apps cannot read it, but anyone with USB debugging access or a bug report from the phone can. This is a known issue.
 
 Android backup is disabled for the app (`allowBackup="false"`). Uninstalling removes the app's private storage and cache; CSV exports remain until you delete them.
 

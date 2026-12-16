@@ -61,7 +61,7 @@ See [SECURITY.md](SECURITY.md) for known security issues.
 
 **The text of your SMS messages does not leave your phone through this app.** Classification is local and there is no CyVach server.
 
-Three qualifications: ML Kit downloads translation models from Google and collects its own usage diagnostics; Voice Scan hands your audio to the phone's speech recogniser, which may be online; and a short prefix of each classified message is written to the phone's system log. Details are in [PRIVACY.md](PRIVACY.md).
+Two qualifications: ML Kit downloads translation models from Google and collects its own usage diagnostics; and Voice Scan hands your audio to the phone's speech recogniser, which may be online. Details are in [PRIVACY.md](PRIVACY.md).
 
 ## Build it yourself
 
@@ -97,4 +97,4 @@ Developed at the Department of Cybersecurity, Shah and Anchor Kutchhi Engineerin
 
 ## Licence
 
-See [LICENSE](LICENSE) for the project's own code and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for libraries, the model, Google ML Kit (which is not open source) and the institutional logos (which are not covered).
+The project's own code is licensed under [Apache-2.0](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for libraries, the model, Google ML Kit (which is not open source) and the institutional logos (which are not covered).
